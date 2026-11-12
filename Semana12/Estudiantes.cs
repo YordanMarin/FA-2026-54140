@@ -30,5 +30,39 @@ namespace Semana12 {
                 Console.WriteLine(i+"\t"+edades[i]);
             }
         }
+
+        public void eliminar(byte ed)
+        {
+            int indice = Array.IndexOf(edades, ed);
+
+            if (indice != -1)
+            {
+                for (int i = indice; i<edades.Length -1;i++)
+                {
+                    edades[i] = edades[i+1];
+                }
+                Array.Resize(ref edades, edades.Length-1);
+                cant--;
+                Console.WriteLine("\nEdad eliminado con éxito.");
+            }
+            else Console.WriteLine("\nLa edad no existe en el arreglo.!");
+        }
+
+        public void ordernar()
+        {
+            for (int i = 0; i<edades.Length-1; i++)
+            {
+                for (int j = 0; j<edades.Length-1-i;j++)
+                {
+                    if (edades[j] < edades[j+1])
+                    {
+                        byte temp = edades[j];
+                        edades[j] = edades[j+1];
+                        edades[j+1] = temp;
+                    }
+                }
+            }
+            Console.WriteLine("\nSe ordeno correctamente.");
+        }
     }
 }

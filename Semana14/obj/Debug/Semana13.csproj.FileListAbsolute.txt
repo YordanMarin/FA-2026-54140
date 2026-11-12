@@ -1,0 +1,7 @@
+C:\Users\YordanM\Desktop\FA-2026-54140\Semana14\bin\Debug\Semana14.exe.config
+C:\Users\YordanM\Desktop\FA-2026-54140\Semana14\bin\Debug\Semana14.exe
+C:\Users\YordanM\Desktop\FA-2026-54140\Semana14\bin\Debug\Semana14.pdb
+C:\Users\YordanM\Desktop\FA-2026-54140\Semana14\obj\Debug\Semana13.csproj.AssemblyReference.cache
+C:\Users\YordanM\Desktop\FA-2026-54140\Semana14\obj\Debug\Semana13.csproj.CoreCompileInputs.cache
+C:\Users\YordanM\Desktop\FA-2026-54140\Semana14\obj\Debug\Semana14.exe
+C:\Users\YordanM\Desktop\FA-2026-54140\Semana14\obj\Debug\Semana14.pdb

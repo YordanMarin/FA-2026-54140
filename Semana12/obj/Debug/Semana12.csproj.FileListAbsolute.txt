@@ -6,3 +6,11 @@ C:\Users\UPN\Desktop\FA-2026-54140\Semana12\obj\Debug\Semana12.csproj.CoreCompil
 C:\Users\UPN\Desktop\FA-2026-54140\Semana12\obj\Debug\Semana12.exe
 C:\Users\UPN\Desktop\FA-2026-54140\Semana12\obj\Debug\Semana12.pdb
 C:\Users\UPN\Desktop\FA-2026-54140\Semana12\obj\Debug\Semana12.exe.config
+C:\Users\YordanM\Desktop\FA-2026-54140\Semana12\bin\Debug\Semana12.exe.config
+C:\Users\YordanM\Desktop\FA-2026-54140\Semana12\bin\Debug\Semana12.exe
+C:\Users\YordanM\Desktop\FA-2026-54140\Semana12\bin\Debug\Semana12.pdb
+C:\Users\YordanM\Desktop\FA-2026-54140\Semana12\obj\Debug\Semana12.csproj.AssemblyReference.cache
+C:\Users\YordanM\Desktop\FA-2026-54140\Semana12\obj\Debug\Semana12.exe.config
+C:\Users\YordanM\Desktop\FA-2026-54140\Semana12\obj\Debug\Semana12.csproj.CoreCompileInputs.cache
+C:\Users\YordanM\Desktop\FA-2026-54140\Semana12\obj\Debug\Semana12.exe
+C:\Users\YordanM\Desktop\FA-2026-54140\Semana12\obj\Debug\Semana12.pdb

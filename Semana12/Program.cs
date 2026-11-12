@@ -28,8 +28,12 @@ namespace Semana12 {
                     case 0:Environment.Exit(0); break;
                     case 1:est.registrar(); break;
                     case 2:est.mostrar(); break;
-                    case 3:break;
-                    case 4:break;
+                    case 3:
+                        Console.Write("\nIngrese la edad a eliminar: ");
+                        byte ed = byte.Parse(Console.ReadLine());
+                        est.eliminar(ed);
+                        break;
+                    case 4:est.ordernar(); break;
                 }
 
                 do {
